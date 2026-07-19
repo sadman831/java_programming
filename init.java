@@ -1,3 +1,4 @@
+//its a demo file for practicing elementary basics of java programming
 public class init {
     public static void main(String[] args)
     {
