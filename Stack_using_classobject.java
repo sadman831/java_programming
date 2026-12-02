@@ -8,7 +8,7 @@ class Stacks{
             System.out.println("stacks overflow");
             return;
         }
-        arr[++top]=x;
+        else arr[++top]=x;
     }
     
     void pop()
@@ -18,7 +18,7 @@ class Stacks{
             System.out.println("Stack underflow");
             return;
         }
-            top--;
+        else top--;
     }
 
     void display()
